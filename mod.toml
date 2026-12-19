@@ -1,0 +1,7 @@
+id = "easy_orders"
+name = "Easy Orders"
+version = "1.0.0"
+author = "Electric"
+description = "Double-click the Harvest, Salvage, or Stow toolbar button (or double-press its keybind) to queue all visible, non-fog-of-war targets. Each order can be toggled individually in EasyOrders.ini."
+required_game_version = ">= 0.1.6021"
+assets = []
